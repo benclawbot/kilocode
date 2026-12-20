@@ -48,7 +48,7 @@
 ```bash
 # npm
 
-![Kilo Code · Project House](assets/project-house-hero.webp)
+![Kilo Code · Project House](assets/project-house-ai-cover.webp)
 
 npm install -g @kilocode/cli
 

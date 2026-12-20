@@ -47,6 +47,9 @@
 
 ```bash
 # npm
+
+![Kilo Code · Project House](assets/project-house-hero.webp)
+
 npm install -g @kilocode/cli
 
 # Or run directly with npx

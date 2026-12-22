@@ -42,7 +42,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Setup Node
-        uses: actions/setup-node@v6 # kilocode_change
+        uses: actions/setup-node@v7 # kilocode_change
         with:
           node-version: "24"
 
